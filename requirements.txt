@@ -1,0 +1,11 @@
+streamlit
+streamlit-option-menu
+nltk
+python-dotenv
+openai
+transformers
+torch
+sentence-transformers
+scikit-learn
+pandas
+requests
